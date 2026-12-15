@@ -34,3 +34,7 @@ Install [Codex CLI](https://developers.openai.com/codex/cli/), run `codex` in th
 **Look for 703 on the phone.** For a second task, try *“Find Dark theme in Settings. Tell me the path without changing it.”* Turn USB debugging off when finished.
 
 [Add Tailscale](SETUP.md#remote-access-with-tailscale) · [Run Codex in Termux](SETUP.md#an-agent-on-the-phone) · [Try the Debian VM](SETUP.md#android-terminals-debian-vm)
+
+## License
+
+The guides and examples in this repository are licensed under the [Apache License 2.0](LICENSE). Third-party tools and services mentioned in the guides have their own terms.
